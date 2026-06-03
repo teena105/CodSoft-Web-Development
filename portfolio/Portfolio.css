@@ -1,0 +1,287 @@
+/* Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Global Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body Styling */
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f5f7fb;
+    color:#222;
+}
+
+/* Header */
+.top-section{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#111827;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* Brand */
+.brand-name{
+    color:white;
+    font-size:28px;
+    font-weight:600;
+}
+
+/* Navigation */
+.menu-list{
+    display:flex;
+    list-style:none;
+}
+
+.menu-list li{
+    margin-left:25px;
+}
+
+.menu-list li a{
+    text-decoration:none;
+    color:white;
+    font-size:15px;
+    transition:0.3s ease;
+}
+
+.menu-list li a:hover{
+    color:#38bdf8;
+}
+
+/* Home Area */
+.home-area{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+.home-content h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.home-content p{
+    max-width:650px;
+    line-height:1.8;
+    margin:auto;
+    font-size:18px;
+}
+
+.explore-btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 35px;
+    background:#38bdf8;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.explore-btn:hover{
+    background:#0284c7;
+    transform:translateY(-3px);
+}
+
+/* Common Section */
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:40px;
+    color:#0f172a;
+}
+
+/* About Section */
+.about-wrapper{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.image-box img{
+    width:320px;
+    border-radius:20px;
+    object-fit:cover;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.about-details{
+    max-width:600px;
+}
+
+.about-details p{
+    margin-bottom:20px;
+    line-height:1.9;
+    font-size:17px;
+}
+
+/* Skills */
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.single-skill{
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+    font-weight:500;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.single-skill:hover{
+    transform:translateY(-8px);
+}
+
+/* Projects */
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+}
+
+.project-box{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 18px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.project-box:hover{
+    transform:translateY(-8px);
+}
+
+.project-box img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.project-info{
+    padding:25px;
+}
+
+.project-info h3{
+    margin-bottom:15px;
+    color:#0f172a;
+}
+
+.project-info p{
+    line-height:1.7;
+}
+
+/* Resume */
+.resume-area{
+    text-align:center;
+    background:#e2e8f0;
+}
+
+.resume-text{
+    margin-bottom:25px;
+    font-size:18px;
+}
+
+.resume-button{
+    display:inline-block;
+    padding:14px 40px;
+    background:#111827;
+    color:white;
+    text-decoration:none;
+    border-radius:35px;
+    transition:0.3s;
+}
+
+.resume-button:hover{
+    background:#2563eb;
+}
+
+/* Contact */
+.contact-area{
+    background:white;
+}
+
+.contact-box{
+    max-width:550px;
+    margin:auto;
+    text-align:center;
+    background:#f8fafc;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.contact-box p{
+    margin-bottom:16px;
+    font-size:18px;
+    display:flex;
+    gap:12px;
+    align-items:center;
+}
+
+.contact-box span{
+    font-weight:600;
+    min-width:90px;
+}
+
+/* Footer */
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* Responsive Design */
+@media(max-width:768px){
+
+    .top-section{
+        flex-direction:column;
+    }
+
+    .menu-list{
+        margin-top:18px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .menu-list li{
+        margin:10px;
+    }
+
+    .home-content h1{
+        font-size:38px;
+    }
+
+    .section-title{
+        font-size:32px;
+    }
+
+    .image-box img{
+        width:100%;
+        max-width:320px;
+    }
+
+}
